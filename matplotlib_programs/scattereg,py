@@ -1,0 +1,12 @@
+import matplotlib.pyplot as plt
+
+x = [1, 2, 3, 4, 5]
+y = [10, 20, 25, 30, 40]
+
+plt.scatter(x, y,c=["Orange","Green","Yellow","Blue","Pink"],marker="*",s=25)
+
+plt.title("Simple Scatter Plot")
+plt.xlabel("X Values")
+plt.ylabel("Y Values")
+
+plt.show()
